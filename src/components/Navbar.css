@@ -1,0 +1,50 @@
+.navbar {
+  position: absolute;   /* instead of sticky */
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 20px 40px; 
+  width: 100%;
+  overflow-x: hidden;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  background: rgba(255, 255, 255, 0);   /* transparent */
+  backdrop-filter: blur(4px);           /* optional glass blur */
+  z-index: 20;
+}
+
+
+/* Logo container */
+.nav-logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* Logo image */
+.nav-logo-img {
+  width: 48px;
+  height: fit-content;
+}
+
+/* Text beside logo */
+.nav-title {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #643536; /* your brown color */
+}
+
+/* Navigation links */
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 40px;
+}
+
+.nav-links li {
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+}
